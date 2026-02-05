@@ -1,0 +1,35 @@
+body {
+  background-color: rgba(40, 40, 40, 1);
+  color: aliceblue
+}
+
+.container {
+  max-width: 900px;
+  margin: 0 auto;
+  padding: 20px;
+}
+
+/* FLEXBOX LAYOUT */
+.row {
+  display: flex;
+  flex-wrap: wrap;      /* allows items to move to next line */
+  gap: 20px;            /* space between boxes */
+  justify-content: center;
+}
+
+/* Each product box */
+.col-12 {
+  flex: 1 1 250px;      /* grow, shrink, minimum width */
+  display: flex;
+}
+.col-lg-6 {
+  max-width: 45%;       /* max width for larger screens */
+}
+
+.card {
+  width: 100%;
+  border: 1px solid #ccc;
+  border-radius: 10px;
+  padding: 16px;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+}
